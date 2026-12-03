@@ -48,3 +48,6 @@ activity manager
 package manager
 
 trusted execution environment 
+
+
+proxy setup hogai but app ka koi request intercept nahi hora burp main kyu? because 
