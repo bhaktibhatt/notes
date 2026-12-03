@@ -50,4 +50,4 @@ package manager
 trusted execution environment 
 
 
-proxy setup hogai but app ka koi request intercept nahi hora burp main kyu? because 
+proxy setup hogai but app ka koi request intercept nahi hora burp main kyu? because app traffic burp ke listener ko nahi jara and TLS handshake ke beech main cut off hora hai 
