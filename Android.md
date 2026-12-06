@@ -52,4 +52,6 @@ trusted execution environment
 
 proxy setup hogai but app ka koi request intercept nahi hora burp main kyu? because app traffic burp ke listener ko nahi jara and TLS handshake ke beech main cut off hora hai 
 
-set gloabal ip adb shell settings put global http_proxy <computer-IP>:8088
+set gloabal ip 
+
+adb shell settings put global http_proxy <computer-IP>:8088
