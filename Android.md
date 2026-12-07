@@ -55,3 +55,4 @@ proxy setup hogai but app ka koi request intercept nahi hora burp main kyu? beca
 set gloabal ip 
 
 adb shell settings put global http_proxy <computer-IP>:8088
+adb shell pm clear com.app.damnvulnerablebank
