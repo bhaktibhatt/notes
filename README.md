@@ -1,3 +1,3 @@
 # Obsidian
 
-A docu
+A log of the words 
