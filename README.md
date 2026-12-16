@@ -1,3 +1,3 @@
 # Obsidian
 
-A log of the words 
+A log of stuff i have done.
