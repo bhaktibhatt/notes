@@ -13,4 +13,5 @@ Burp’s **Proxy tool** then:
 This allows you to see everything happening behind the scenes: cookies, parameters, headers, authentication tokens, and more.
 
 For HTTPS, Burp uses its **self-signed SSL certificate** to decrypt the traffic, allowing full visibility into even “secure” data streams.
+Custom actions
 
