@@ -2,5 +2,5 @@ errors messages se hints looo
 information disclosure 
 
 
-for p
+for php based applications kahi bhi try nahi krna hai yeh
 /cgi-bin/phpinfo.php
