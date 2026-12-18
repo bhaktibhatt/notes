@@ -2,7 +2,7 @@ ADB -  android debug bridge
 emulator start - ~/Android/Sdk/emulator/emulator -avd Gu3ssWeak_Android14_API34
 adb devices
 adb shell 
-adb logcat | grep whatyouwannalookfor
+adb logcat | grep -i "whatyouwannalookfor"
 run-as -> bypass application sandbox
 adb servers runs on 5073 port 
 android 11 ke upar usb ke bina adb use kr sakti hu wireless debugging follow -> https://developer.android.com/tools/adb
