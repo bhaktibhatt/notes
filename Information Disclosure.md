@@ -6,3 +6,4 @@ hard coded API keys exposed, IP addresses, database credentials, and so on in th
 for php based applications kahi bhi try nahi krna hai yeh
 /cgi-bin/phpinfo.php
 
+ 
