@@ -22,5 +22,7 @@ abh there are many ways to execute an SQLi
 now this lab has a vuln in its search bar filter 
 it executes something like 
 SELECT * FROM products WHERE category = 'Accessories' AND released = 1
+for below  search 
 
-![[L1_01.png]]filter category shows 
+![[L1_01.png]]filter category 
+
