@@ -26,4 +26,4 @@ for below  search
 
 ![[L1_01.png]]filter category 
 
-and if  i try to add 
+and if  i try to add a palyoad such as '-- 
