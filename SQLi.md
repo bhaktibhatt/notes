@@ -42,3 +42,4 @@ now we want to fire a query as below where AND released = 1 can be commented out
 SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 ```
 
+![[L1_03.png]]
