@@ -43,3 +43,8 @@ SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 ```
 
 ![[L1_03.png]]
+
+
+
+this was very easy and real world main intni insecure web application koi nahi banata 
+
