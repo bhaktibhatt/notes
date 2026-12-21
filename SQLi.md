@@ -1,0 +1,22 @@
+
+a vuln where attacker tricks a web app by accessing/changing database info without permission
+
+SQLi can occur in `WHERE` clause of the `SELECT` query
+
+WHERE clause actually kaise execute hota hai?
+
+> SELECT column1, column2 
+> FROM table_name 
+> WHERE condition;
+
+INSERT, UPDATE, DELETE, ORDER BY clause bhi aa sakta hai 
+thoda bhut SQL malum hua toh easy padega SQLi krna and, understanding what query is application is firing for a particular action 
+for example when main kuch search bar pe dalti hu toh select firing hoga  where condition -> mera search 
+
+Aisa zaroori nahi hai ki yahi cheez har jagha ho  
+
+abh there are many ways to execute an SQLi 
+1. check krne ka error are ki nahi use the comment sequence  `--`
+2. basic 1=1 wala payload dalke deko yeh WHERE clause ke condition ko force krega to return true and hence return the data 
+
+now this lab has a vuln in
