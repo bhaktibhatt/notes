@@ -27,6 +27,10 @@ for below  search
 ![[L1_01.png]]filter category 
 
 and if  i try to add a palyoad such as `'--` 
-so something like this below 
-![[L1_02.png]]the query that is executed is 
-`SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1`
+the query that is executed is 
+```jsx
+SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1
+```
+
+so something like this below is what we 
+![[L1_02.png]]
