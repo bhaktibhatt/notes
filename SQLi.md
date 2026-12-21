@@ -37,7 +37,8 @@ so something like this below is what we get
 we can confirm that there is potential sqli present
 
 
-
+now we want to fire a query as below where AND released = 1 can be commented out to display unreleased products as well 
 ```jsx
 SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 ```
+
