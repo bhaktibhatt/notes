@@ -19,4 +19,7 @@ abh there are many ways to execute an SQLi
 1. check krne ka error are ki nahi use the comment sequence  `--`
 2. basic 1=1 wala payload dalke deko yeh WHERE clause ke condition ko force krega to return true and hence return the data 
 
-now this lab has a vuln in
+now this lab has a vuln in its search bar filter 
+it executes something like 
+SELECT * FROM products WHERE category = 'Accessories' AND released = 1
+
