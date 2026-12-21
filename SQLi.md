@@ -23,4 +23,4 @@ now this lab has a vuln in its search bar filter
 it executes something like 
 SELECT * FROM products WHERE category = 'Accessories' AND released = 1
 
-![[L1_01.png]]
+![[L1_01.png]]filter category shows 
