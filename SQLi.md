@@ -32,5 +32,5 @@ the query that is executed is
 SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1
 ```
 
-so something like this below is what we 
+so something like this below is what we get 
 ![[L1_02.png]]
