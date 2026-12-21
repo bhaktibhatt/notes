@@ -34,3 +34,10 @@ SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1
 
 so something like this below is what we get 
 ![[L1_02.png]]
+we can confirm that there is potential sqli present
+
+
+
+```jsx
+SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
+```
