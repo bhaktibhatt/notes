@@ -26,7 +26,7 @@ If a programmer writes code like
 "SELECT * FROM users WHERE username ='"+ username + "'"
 ```
 
-xThe programmer directly inserts user input into the SQL query, and hence the database cannot tell which part of the query is from the programmer and which is from the user; it is only seen as an SQL injection.
+The programmer directly inserts user input into the SQL query, and hence the database cannot tell which part of the query is from the programmer and which is from the user; it is only seen as an SQL injection.
 
 Example
 
