@@ -28,4 +28,5 @@ for below  search
 
 and if  i try to add a palyoad such as `'--` 
 so something like this below 
-![[L1_02.png]]
+![[L1_02.png]]the query that is executed is 
+`SELECT * FROM products WHERE category = 'Gifts'--' AND released = 1`
