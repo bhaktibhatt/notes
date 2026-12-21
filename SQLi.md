@@ -48,3 +48,8 @@ SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 
 this was very easy and real world main intni insecure web application koi nahi banata 
 
+
+
+
+SELECT * FROM products WHERE category = 'Accessories'
+abhi mujhe iske sath 
