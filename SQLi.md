@@ -58,4 +58,4 @@ abhi mujhe iske sath
 also cheeze step by step krni hoti directly jump nahi krna hota things go difficult for me when i directly jump to the solution and i dont understand it because i have not yeh understood how the application is actually working
 
 
-SQL map bhi use kr sakt e
+SQL map -> try levergeing studd
