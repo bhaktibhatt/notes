@@ -11,7 +11,7 @@ WHERE clause actually kaise execute hota hai?
 
 INSERT, UPDATE, DELETE, ORDER BY clause bhi aa sakta hai 
 thoda bhut SQL malum hua toh easy padega SQLi krna and, understanding what query is application is firing for a particular action 
-for example when main kuch search bar pe dalti hu toh select firing hoga  where condition -> mera search 
+for example when main kuch search bar pe dalti hu toh select fire  hoga  where condition -> mera search 
 
 Aisa zaroori nahi hai ki yahi cheez har jagha ho  
 
