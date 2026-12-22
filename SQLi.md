@@ -53,3 +53,6 @@ this was very easy and real world main intni insecure web application koi nahi b
 
 SELECT * FROM products WHERE category = 'Accessories'
 abhi mujhe iske sath 
+
+
+also cheeze step by step krni hoti directly jump nahi krna hota things go difficult for me when i directly jump to the solution and i dont understnad 
