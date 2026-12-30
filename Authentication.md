@@ -1,3 +1,4 @@
 This is like the most basic shit
 
-i always get c
+i soemtimes might get confused between authentication and authoriation
+sooo
