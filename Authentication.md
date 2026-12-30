@@ -10,4 +10,10 @@ and [[Authorisation]] is like what can i do like how scope or access do i have t
 
 
 
-okay so there are few types of aut
+okay so there are few types of authentication methods actually used irl as given below
+- **Basic Authentication**
+- **Token Based Authentication**
+- **Json Web Token (JWT)**
+- **Session Based Authentication**
+- **Open** ==**authorization**== **(OAuth) ( Authorization )**
+- **Single Sign On (SSO)**
