@@ -17,3 +17,4 @@ okay so there are few types of authentication methods actually used irl as given
 - **Session Based Authentication**
 - **Open** ==**authorization**== **(OAuth) ( Authorization )**
 - **Single Sign On (SSO)**
+https://medium.com/@alyragab70/authentication-types-and-techniques-eb8232eebcfb
