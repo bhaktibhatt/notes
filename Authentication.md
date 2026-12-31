@@ -24,3 +24,8 @@ lab write up for guidance
 https://medium.com/@trdiofcl/lab-username-enumeration-via-response-timing-authentication-portswigger-writeup-c8d6994be179
 
 [[Lab Username enumeration via subtly different responses]]
+
+ What was the clue? 
+ What did it suggest, and why?
+ What would you check to avoid a false conclusion? 
+ How should the application prevent the leak?  
