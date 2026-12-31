@@ -22,3 +22,5 @@ https://medium.com/@alyragab70/authentication-types-and-techniques-eb8232eebcfb
 
 lab write up for guidance
 https://medium.com/@trdiofcl/lab-username-enumeration-via-response-timing-authentication-portswigger-writeup-c8d6994be179
+
+Lab
